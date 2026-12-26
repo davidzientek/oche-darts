@@ -1,5 +1,5 @@
-// OCHE 2.5 - network-first update fix. Does not touch localStorage.
-const CACHE = 'oche-score-v2.5-live-auto-1';
+// OCHE 2.6 - network-first update fix. Does not touch localStorage.
+const CACHE = 'oche-score-v2.6-live-diagnostics-1';
 const HOME = new URL('./index.html', self.location.href).href;
 const ASSETS = ['./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', event => {
